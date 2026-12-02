@@ -8,17 +8,17 @@ Entry for the [make.fun bounty "The Funniest Thing Your Washing Machine Would Sa
 
 ## The entry
 
-> I know what you did last weekend. The spin cycle shook it out of your pockets.
+> Forty washes and that hoodie still smells like your ex. At this point, I'm the one dating him.
 
-One short first-person line in the washing machine's voice. The blackmail
-setup turns on a misdirect: the machine is not a witness to the weekend, it
-just shook the evidence out of the owner's pockets mid-spin. Smug, short,
-and only a washing machine could say it — drum, spin, pockets.
+One short first-person line in the washing machine's voice. The grievance
+is logged like a wash diary — forty washes, one hoodie, one ex who will
+not rinse out — and the verdict reclassifies the machine from appliance
+to successor. Smug, wounded, and only a washing machine could say it.
 
 ## How it works
 
 `main.ts` (Node) writes the line deterministically to `/output/entry.txt`
-(78 characters, inside the 1–280 gate).
+(94 characters, inside the 1–280 gate).
 
 ```sh
 node main.ts
